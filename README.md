@@ -8,7 +8,7 @@ https://ai-farming-assistant-ard2.onrender.com
 
 ## 📂 GitHub Repository
 
-https://github.com/Gani077/AI-Farming-Assistant
+https://github.com/svs-ganesh/AI-Farming-Assistant
 
 ---
 
@@ -58,7 +58,7 @@ https://github.com/Gani077/AI-Farming-Assistant
 ### Clone Repository
 
 ```bash
-git clone https://github.com/Gani077/AI-Farming-Assistant.git
+git clone https://github.com/svs-ganesh/AI-Farming-Assistant.git
 cd AI-Farming-Assistant
 ```
 
@@ -184,7 +184,7 @@ AI-Farming-Assistant/
 
 📧 Email: [svsganesh077@gmail.com](mailto:svsganesh077@gmail.com)
 
-💻 GitHub: https://github.com/Gani077
+💻 GitHub: https://github.com/svs-ganesh
 
 ---
 
